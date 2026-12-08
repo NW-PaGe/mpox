@@ -37,7 +37,7 @@ subsample:
   wa:
     group_by: "--group-by division year"
     sequences_per_group: "--sequences-per-group 500"
-    query: "'division == \"Washington\"'"
+    query: '"(division == \"Washington\") & (clade == \"IIb\")"'
     force: true
 
   global:
