@@ -161,8 +161,24 @@ When you run the build using `nextstrain build .`, Nextstrain uses Snakemake as 
 
 ## Run the Build
 Ensure you are in the `mpox/phylogenetic` folder when running this build.
+
+**Clade II:**
+
 ```
- nextstrain build --configfile wa_mpxv/wa_config_hmpxv1.yaml
+ nextstrain build . --configfile wa_mpxv/wa_config_hmpxv1.yaml
+```
+
+**Clade Ia:**
+(Note that as of Nov 30, 2026, you will get an error if you try to run this config because it focuses on USA sequences, which there are not currently any)
+
+```
+ nextstrain build . --configfile wa_mpxv/wa_config_hmpxv_1a.yaml --cores 4
+```
+
+**Clade Ib:**
+
+```
+ nextstrain build . --configfile wa_mpxv/wa_config_hmpxv_1b.yaml --cores 4
 ```
 
 
