@@ -42,6 +42,11 @@
       "type": "categorical"
     },
     {
+      "key": "state",
+      "title": "State",
+      "type": "categorical"
+    },
+    {
       "key": "host",
       "title": "Host",
       "type": "categorical"
@@ -84,6 +89,7 @@
     "host",
     "division",
     "location",
+    "state",
     "county"
   ]
 }
